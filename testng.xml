@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="com.pentamount.masterScriptsTest.AddMedicineTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddDenialCodeTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddTilteTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddSmokingStatusTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddQualityTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddSourceTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddPdfFieldTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddChecklistPropertyTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddIngredientTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddNationalityTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddFrequencyTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddBrandTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddComplaintsTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddRelationTypeTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddStaffRoleTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddROSHeadTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddLanguageTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddAssessmentMethodTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddMaritalStatusTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddStaffTypeTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddBloodGroupTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddFunctionsTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddAllergyAndAddSubstanceTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddGenderTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddFormTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddPatientTypeTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddICDandChapterAndBlockTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddSmokingTypeTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddEmploymentStatusTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddImmunizationTest"/>
+      <class name="com.pentamount.masterScriptsTest.AddSexualOrientationTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

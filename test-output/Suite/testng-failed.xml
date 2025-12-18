@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="com.pentamount.masterScriptsTest.AddROSHeadTest">
+        <methods>
+          <include name="addROSHeadTest"/>
+          <include name="updateROSHeadTest"/>
+          <include name="afterSuiteTest"/>
+          <include name="beforeClassTest"/>
+          <include name="addROSDetailsTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddROSHeadTest -->
+      <class name="com.pentamount.masterScriptsTest.AddLanguageTest">
+        <methods>
+          <include name="afterSuiteTest"/>
+          <include name="beforeClassTest"/>
+          <include name="addLanguageTest"/>
+          <include name="updateLanguageTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddLanguageTest -->
+      <class name="com.pentamount.masterScriptsTest.AddPatientTypeTest">
+        <methods>
+          <include name="updatePatientTypeTest"/>
+          <include name="afterSuiteTest"/>
+          <include name="addPatientTypeTest"/>
+          <include name="beforeClassTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddPatientTypeTest -->
+      <class name="com.pentamount.masterScriptsTest.AddBloodGroupTest">
+        <methods>
+          <include name="afterSuiteTest"/>
+          <include name="addBloodGroupTest"/>
+          <include name="updateBloodGroupTest"/>
+          <include name="beforeClassTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddBloodGroupTest -->
+      <class name="com.pentamount.masterScriptsTest.AddTilteTest">
+        <methods>
+          <include name="addTitleTest"/>
+          <include name="afterSuiteTest"/>
+          <include name="beforeClassTest"/>
+          <include name="updateTitleTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddTilteTest -->
+      <class name="com.pentamount.masterScriptsTest.AddSourceTest">
+        <methods>
+          <include name="updateSourceTest"/>
+          <include name="addSourceTest"/>
+          <include name="afterSuiteTest"/>
+          <include name="beforeClassTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddSourceTest -->
+      <class name="com.pentamount.masterScriptsTest.AddComplaintsTest">
+        <methods>
+          <include name="addComplaintsTest"/>
+          <include name="afterSuiteTest"/>
+          <include name="updateComplaintsTest"/>
+          <include name="beforeClassTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddComplaintsTest -->
+      <class name="com.pentamount.masterScriptsTest.AddAssessmentMethodTest">
+        <methods>
+          <include name="addFallRiskTest"/>
+          <include name="updateFallRiskTest"/>
+          <include name="addAssessmentMethodTest"/>
+          <include name="afterSuiteTest"/>
+          <include name="beforeClassTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddAssessmentMethodTest -->
+      <class name="com.pentamount.masterScriptsTest.AddSmokingTypeTest">
+        <methods>
+          <include name="addSmokingTypeTest"/>
+          <include name="updateAddSmokingTypeTest"/>
+          <include name="afterSuiteTest"/>
+          <include name="beforeClassTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddSmokingTypeTest -->
+      <class name="com.pentamount.masterScriptsTest.AddStaffRoleTest">
+        <methods>
+          <include name="updateStaffRoleTest"/>
+          <include name="afterSuiteTest"/>
+          <include name="beforeClassTest"/>
+          <include name="addStaffRoleTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddStaffRoleTest -->
+      <class name="com.pentamount.masterScriptsTest.AddNationalityTest">
+        <methods>
+          <include name="afterSuiteTest"/>
+          <include name="updateNationalityTest"/>
+          <include name="beforeClassTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="addNamtionalityTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddNationalityTest -->
+      <class name="com.pentamount.masterScriptsTest.AddDenialCodeTest">
+        <methods>
+          <include name="addDenialCodeTest"/>
+          <include name="updateDenialCodeTest"/>
+          <include name="afterSuiteTest"/>
+          <include name="beforeClassTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddDenialCodeTest -->
+      <class name="com.pentamount.masterScriptsTest.AddStaffTypeTest">
+        <methods>
+          <include name="updateStaffType"/>
+          <include name="afterSuiteTest"/>
+          <include name="beforeClassTest"/>
+          <include name="addStaffTypeTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddStaffTypeTest -->
+      <class name="com.pentamount.masterScriptsTest.AddGenderTest">
+        <methods>
+          <include name="updateGenderTest"/>
+          <include name="afterSuiteTest"/>
+          <include name="beforeClassTest"/>
+          <include name="addGenderTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddGenderTest -->
+      <class name="com.pentamount.masterScriptsTest.AddPdfFieldTest">
+        <methods>
+          <include name="afterSuiteTest"/>
+          <include name="beforeClassTest"/>
+          <include name="addPdfFieldTest"/>
+          <include name="updatePdfFieldTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddPdfFieldTest -->
+      <class name="com.pentamount.masterScriptsTest.AddSexualOrientationTest">
+        <methods>
+          <include name="afterSuiteTest"/>
+          <include name="updateAddSexualOrientationTest"/>
+          <include name="beforeClassTest"/>
+          <include name="addSexualOrientationTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddSexualOrientationTest -->
+      <class name="com.pentamount.masterScriptsTest.AddImmunizationTest">
+        <methods>
+          <include name="afterSuiteTest"/>
+          <include name="beforeClassTest"/>
+          <include name="afterClassTest"/>
+          <include name="updateImmunizationTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="addImmunizationTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddImmunizationTest -->
+      <class name="com.pentamount.masterScriptsTest.AddFormTest">
+        <methods>
+          <include name="updateAddFormTest"/>
+          <include name="addFormTest"/>
+          <include name="afterSuiteTest"/>
+          <include name="beforeClassTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddFormTest -->
+      <class name="com.pentamount.masterScriptsTest.AddEmploymentStatusTest">
+        <methods>
+          <include name="afterSuiteTest"/>
+          <include name="beforeClassTest"/>
+          <include name="addEmploymentStatusTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="updateEmploymentStatusTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddEmploymentStatusTest -->
+      <class name="com.pentamount.masterScriptsTest.AddMedicineTest">
+        <methods>
+          <include name="addMedicineTest"/>
+          <include name="updateMedicineTest"/>
+          <include name="afterSuiteTest"/>
+          <include name="beforeClassTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddMedicineTest -->
+      <class name="com.pentamount.masterScriptsTest.AddIngredientTest">
+        <methods>
+          <include name="addIngredientTest"/>
+          <include name="updateIngredientTest"/>
+          <include name="afterSuiteTest"/>
+          <include name="beforeClassTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddIngredientTest -->
+      <class name="com.pentamount.masterScriptsTest.AddFrequencyTest">
+        <methods>
+          <include name="updateFrequencyTest"/>
+          <include name="afterSuiteTest"/>
+          <include name="addFrequencyTest"/>
+          <include name="beforeClassTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddFrequencyTest -->
+      <class name="com.pentamount.masterScriptsTest.AddQualityTest">
+        <methods>
+          <include name="afterSuiteTest"/>
+          <include name="addQualityTest"/>
+          <include name="beforeClassTest"/>
+          <include name="afterClassTest"/>
+          <include name="updateAddQualityTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddQualityTest -->
+      <class name="com.pentamount.masterScriptsTest.AddFunctionsTest">
+        <methods>
+          <include name="afterSuiteTest"/>
+          <include name="updateAddFunctionsTest"/>
+          <include name="beforeClassTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddFunctionsTest -->
+      <class name="com.pentamount.masterScriptsTest.AddICDandChapterAndBlockTest">
+        <methods>
+          <include name="addChapterTest"/>
+          <include name="addBlockTest"/>
+          <include name="afterSuiteTest"/>
+          <include name="addICD"/>
+          <include name="beforeClassTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddICDandChapterAndBlockTest -->
+      <class name="com.pentamount.masterScriptsTest.AddChecklistPropertyTest">
+        <methods>
+          <include name="updateChecklistPropertyTest"/>
+          <include name="afterSuiteTest"/>
+          <include name="beforeClassTest"/>
+          <include name="addChecklistPropertyTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddChecklistPropertyTest -->
+      <class name="com.pentamount.masterScriptsTest.AddBrandTest">
+        <methods>
+          <include name="afterSuiteTest"/>
+          <include name="beforeClassTest"/>
+          <include name="updateAddBrandTest"/>
+          <include name="addBrandTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddBrandTest -->
+      <class name="com.pentamount.masterScriptsTest.AddAllergyAndAddSubstanceTest">
+        <methods>
+          <include name="afterSuiteTest"/>
+          <include name="beforeClassTest"/>
+          <include name="addAllergyTest"/>
+          <include name="afterClassTest"/>
+          <include name="addSubstanceTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddAllergyAndAddSubstanceTest -->
+      <class name="com.pentamount.masterScriptsTest.AddRelationTypeTest">
+        <methods>
+          <include name="afterSuiteTest"/>
+          <include name="beforeClassTest"/>
+          <include name="updateRelationTypeTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="addRelationTypeTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddRelationTypeTest -->
+      <class name="com.pentamount.masterScriptsTest.AddMaritalStatusTest">
+        <methods>
+          <include name="addMaritalStatusTest"/>
+          <include name="afterSuiteTest"/>
+          <include name="updateMaritalStatusTest"/>
+          <include name="beforeClassTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddMaritalStatusTest -->
+      <class name="com.pentamount.masterScriptsTest.AddSmokingStatusTest">
+        <methods>
+          <include name="updateAddSmokingStatusTest"/>
+          <include name="addSmokingStatusTest"/>
+          <include name="afterSuiteTest"/>
+          <include name="beforeClassTest"/>
+          <include name="afterClassTest"/>
+          <include name="beforeMethodTest"/>
+          <include name="beforeSuiteTest"/>
+          <include name="afterMethodTest"/>
+        </methods>
+      </class> <!-- com.pentamount.masterScriptsTest.AddSmokingStatusTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
